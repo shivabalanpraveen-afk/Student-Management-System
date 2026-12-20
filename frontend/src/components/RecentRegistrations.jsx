@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import API from "../api";
+import API from "../services/api";
 
 function RecentRegistrations() {
   const [students, setStudents] = useState([]);
